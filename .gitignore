@@ -1,0 +1,16 @@
+# NetBeans specific
+nbproject/private/
+build/
+dist/
+nbbuild/
+nbaritfacts/
+nbdist/
+
+# Dependencies
+# We keep /lib because sqlite-jdbc.jar is inside and required for execution
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Do not ignore library.db as it is the offline database required for porting the app.
